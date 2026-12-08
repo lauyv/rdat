@@ -73,8 +73,6 @@ DIRECT_DOMAIN_SUFFIX = (
     "msftconnecttest.com",
     "msftncsi.com",
     "hotmail.com",
-    "baozimh.com",
-    "baozicdn.com",
 )
 
 PROXY_DOMAIN: tuple[str, ...] = ()
